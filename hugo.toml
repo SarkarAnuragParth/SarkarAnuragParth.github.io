@@ -5,7 +5,7 @@ theme = "hugo-profile"
 
 [params]
   title = "Anurag Sarkar"
-  description = "ML Research Engineer"
+  description = "Software Engineer & Aspiring Researcher"
   favicon = "/learning-machine-ai-icon (1).png"
 
   # HERO / INTRO
@@ -21,16 +21,15 @@ theme = "hugo-profile"
     enable = true
     title = "Featured Articles"
     [[params.featured.items]]
+      title = "Implementing DragGAN using JAX & Flax NNX"
+      content = "A from-scratch implementation of DragGAN using JAX and Flax NNX."
+      link = "/projects/implementing-draggan-using-jax--flax-nnx/"
+      date = "July 10, 2026"
+
+    [[params.featured.items]]
       title = "How Neural networks are tied to probability distributions"
       content = "Clarifying the relation between neural networks and probability distributions"
       link = "/posts/probability-in-nn/"
-      date = "January 12, 2025"
-  
-
-    [[params.featured.items]]
-      title = "Understanding Neural Networks"
-      content = "An intuitive approach to understanding neural networks that does not sacrifice generality"
-      link = "/posts/understanding-neural-networks/"
       date = "January 12, 2025"
 
   [params.font]
