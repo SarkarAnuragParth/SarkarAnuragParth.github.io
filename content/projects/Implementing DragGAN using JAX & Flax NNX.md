@@ -17,7 +17,7 @@ image: "/images/projects/cover_image.png"
 
 *(For those already familiar with this topic, feel free to skip this section)*
 
-You can imagine DragGAN as a tool that lets you use your cursor to drag one point in an image to the other, and when I say “drag,” I don’t mean that wonky Photoshop-type of dragging that stretches/compresses the subject. I mean a semantically preserved, faithful manipulation of the image. For example, let’s say we have a smiling kid. If I don’t want the kid to smile anymore, I could tell him Santa is not real and make fun of his hair. However, social norms say such behaviour is wrong. So instead I would take a photo of the child’s face (with the parent’s consent ofcourse), go back to my laptop, upload the photo, and drag certain points like so:
+You can imagine DragGAN as a tool that lets you use your cursor to drag one point in an image to the other, and when I say “drag,” I don’t mean that wonky Photoshop-type of dragging that stretches/compresses the subject. I mean a semantically preserved, faithful manipulation of the image. For example, let’s say we have a smiling kid. If I don’t want the kid to smile anymore, I could tell him Santa is not real and make fun of his hair. However, social norms say such behaviour is wrong. So instead I would take a photo of the child’s face, upload the photo to my software, and drag certain points like so:
 
 ![Smiling kid](/images/projects/smiling_kid.jpg)
 
@@ -26,6 +26,8 @@ DragGAN would then apply a transformation to give an image like:
 ![Smile Gone](/images/projects/smile_gone.jpg)
 
 And viola! A totally socially acceptable way to make a kid’s smile disappear. Jokes aside, DragGAN allows you to perform many such manipulations; closing the eyes in image of a human face, changing the size of the wheel in the image of a car; you could perform endless transformations at a high semantic level. We will henceforth refer to these transformations as pointwise manipulations. Now how does DragGAN achieve this? The authors have already given a detailed and technical explanation on how *it is able to do this*, but I like to think about it through a more high-level perspective because, to me, DragGAN elegantly utilises one of my favourite concepts in machine learning, the *[manifold hypothesis.](https://en.wikipedia.org/wiki/Manifold_hypothesis)*
+
+------------------------------------------------------------------------
 
 ### How DragGAN uses the manifold
 
