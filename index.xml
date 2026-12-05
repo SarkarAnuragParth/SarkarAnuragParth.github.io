@@ -20,7 +20,7 @@
       <link>http://localhost:1313/projects/implementing-draggan-using-jax--flax-nnx/</link>
       <pubDate>Fri, 10 Jul 2026 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/projects/implementing-draggan-using-jax--flax-nnx/</guid>
-      <description>&lt;p&gt;&lt;em&gt;I have never used the JAX framework before but wanted to learn it. So I decided to read the &lt;a href=&#34;https://arxiv.org/pdf/2305.10973&#34;&gt;DragGAN paper&lt;/a&gt; and implement it using JAX and Flax NNX. This post will cover a high-level overview of DragGAN, things I found interesting about the JAX framework, analysis of my implementation, experiments and corresponding findings. I will not cover implementation details here, you can go through the repository, and my &lt;strong&gt;&lt;a href=&#34;http://localhost:1313/posts/implementation-experience-and-thought-process---draggan-flax/&#34;&gt;thought dump&lt;/a&gt;&lt;/strong&gt; for that&lt;/em&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;em&gt;I have never used the JAX framework before but wanted to learn it. So I decided to read the &lt;a href=&#34;https://arxiv.org/pdf/2305.10973&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;DragGAN paper&lt;/a&gt; and implement it using JAX and Flax NNX. This post will cover a high-level overview of DragGAN, things I found interesting about the JAX framework, analysis of my implementation, experiments and corresponding findings. I will not cover implementation details here, you can go through the repository, and my &lt;strong&gt;&lt;a href=&#34;http://localhost:1313/posts/implementation-experience-and-thought-process---draggan-flax/&#34;&gt;thought dump&lt;/a&gt;&lt;/strong&gt; for that&lt;/em&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Implementation Experience and Thought Process - DragGAN</title>
@@ -41,14 +41,14 @@
       <link>http://localhost:1313/contact/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/contact/</guid>
-      <description>&lt;p&gt;Anurag Sarkar&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;mailto:anuragsarkar574@gmail.com&#34;&gt;anuragsarkar574@gmail.com&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.linkedin.com/in/anurag-sarkar-626804233&#34;&gt;LinkedIn&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://github.com/SarkarAnuragParth&#34;&gt;Github&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;Anurag Sarkar&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;mailto:anuragsarkar574@gmail.com&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;anuragsarkar574@gmail.com&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.linkedin.com/in/anurag-sarkar-626804233&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;LinkedIn&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://github.com/SarkarAnuragParth&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;Github&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>CV</title>
       <link>http://localhost:1313/cv/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/cv/</guid>
-      <description>&lt;p&gt;&lt;a href=&#34;http://localhost:1313/AnuragSarkarResume.pdf&#34;&gt;Download PDF&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;a href=&#34;http://localhost:1313/AnuragSarkarResume.pdf&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;Download PDF&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
