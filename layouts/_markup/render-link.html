@@ -1,0 +1,12 @@
+
+{{- $u := urls.Parse .Destination -}}
+{{- $isPDF := strings.HasSuffix (lower $u.Path) ".pdf" -}}
+{{- $openNewTab := or $u.IsAbs $isPDF -}}
+
+<a href="{{ .Destination | safeURL }}"
+    {{- with .Title }} title="{{ . }}"{{ end -}}
+    {{- if $openNewTab }} target="_blank" rel="noopener noreferrer"{{ end -}}
+>
+    {{- with .Text }}{{ . }}{{ end -}}
+</a>
+{{- /* chomp trailing newline */ -}}
