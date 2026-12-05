@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 
-<head><meta charset="UTF-8">
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta http-equiv="X-UA-Compatible" content="ie=edge">
 <meta http-equiv="Accept-CH" content="DPR, Viewport-Width, Width">
@@ -28,7 +28,7 @@
 
 
 
-<meta property="og:url" content="https://sarkaranuragparth.github.io/posts/understanding-neural-networks/">
+<meta property="og:url" content="http://localhost:1313/posts/understanding-neural-networks/">
   <meta property="og:site_name" content="Anurag Sarkar">
   <meta property="og:title" content="Understanding Neural Networks">
   <meta property="og:description" content="An intuitive approach to understanding neural networks that does not sacrifice generality">
@@ -317,7 +317,7 @@ Understanding Neural Networks | Anurag Sarkar
           
           <article class="page-content  p-2">
           <p>If you like reading tech news or articles, you&rsquo;ve probably come across the term neural networks at some point. People love throwing this term around and treat it like a black box with the ability to perform any task, but there is much more to it. In this post, I will give an intuitive and formal explanation of neural networks. This post talks about what neural networks are, not how they are trained or why they work so well. I will dissect those concepts in later posts.</p>
-<p><code> P.S. If you have already studied neural networks, I would recommend FORGETTING whatever you have learned before reading this. It'll help you get a new perspective. </code></p>
+<p><code>P.S. If you have already studied neural networks, I would recommend FORGETTING whatever you have learned before reading this. It'll help you get a new perspective.</code></p>
 <h4 id="what-exactly-is-a-neural-network">What exactly is a neural network?</h4>
 <p>Academics describe neural networks as a range of functions represented by directed acyclic graphs where vertices represent some kind of constrained functions, and edges represent the composition of those functions. This explanation is intuitively useless (although very important in a formal setting). When most people describe a neural network, they actually describe a <em>fully connected neural network</em>, which leads to confusion later on.</p>
 <p>To answer the question of what exactly is a neural network, we take small steps</p>
@@ -326,10 +326,10 @@ Understanding Neural Networks | Anurag Sarkar
 <li>The term network in neural networks points to the presence of an architecture. Every neural network is characterized by an architecture. The architecture of the neural network largely influences the nature of the function it represents. Every architecture is usually composed of multiple elementary and differentiable functions and their compositions.</li>
 <li>A neural network with a given architecture represents a <em>family of functions</em>. This family of functions is usually parameterized by a continuous high-dimensional variable θ, and training usually consists of manipulating θ according to our needs.</li>
 </ul>
-<p><code> For those who don't remember, a family of functions is a group or set of functions with a similar characteristic feature. For example, f(x) = θx + 2 represents a family of functions. f(x) = x + 2 and f(x) = 2x + 2 are part of the same family. Here θ parameterizes the family and ties all the functions together (The similar characteristic feature I mentioned). </code></p>
+<p><code>For those who don't remember, a family of functions is a group or set of functions with a similar characteristic feature. For example, f(x) = θx + 2 represents a family of functions. f(x) = x + 2 and f(x) = 2x + 2 are part of the same family. Here θ parameterizes the family and ties all the functions together (The similar characteristic feature I mentioned).</code></p>
 <p>So far, we have defined two characteristics of a neural network: Its <em>architecture</em> and <em>parameters</em>. Training the neural network consists of changing/manipulating the parameters until the neural network performs well on a given task (When I say performs well, I don&rsquo;t mean it subjectively, there are objective metrics that measure the performance of a neural network, and they vary for each task).
 Thus, our intuitive definition of neural networks up to now is: <em>Neural networks represent a parameterized family of functions that is decided by the network&rsquo;s architecture and parameter set. Training the network involves changing the parameters in accordance with a training algorithm A.</em></p>
-<p><code> Parameter set refers to the set of values that the parameter(s) is/are allowed to take. </code></p>
+<p><code>Parameter set refers to the set of values that the parameter(s) is/are allowed to take.</code></p>
 <ul>
 <li>However, this definition is missing one crucial component, it doesn&rsquo;t tell us what a neural network is used for.</li>
 </ul>

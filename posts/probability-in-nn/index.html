@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 
-<head><meta charset="UTF-8">
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta http-equiv="X-UA-Compatible" content="ie=edge">
 <meta http-equiv="Accept-CH" content="DPR, Viewport-Width, Width">
@@ -28,7 +28,7 @@
 
 
 
-<meta property="og:url" content="https://sarkaranuragparth.github.io/posts/probability-in-nn/">
+<meta property="og:url" content="http://localhost:1313/posts/probability-in-nn/">
   <meta property="og:site_name" content="Anurag Sarkar">
   <meta property="og:title" content="How Neural networks are tied to probability distributions">
   <meta property="og:description" content="Clarifying the relation between neural networks and probability distributions">
@@ -344,11 +344,11 @@ f(x \mid p) = p^x(1-p)^{1-x},
 \qquad x \in {0,1},; 0 \le p \le 1.
 $$</p>
 <p>etc. One will notice that these distribution functions have an unknown value, which we refer to as the parameter of that distribution function. These parameters largely influence the probability distribution function, changing its shape, position, and scale significantly. In the case of the Gaussian distribution, the mean and variance controlled the location and shape of the bell curve. In the case of the Bernoulli distribution, the parameter would control the weight of the probability of one variable. <em>Thus, probability distributions are characterized by a set of values referred to as their parameters.</em></p>
-<p><code> Probability distribution functions with variable parameters represent a family of distributions. </code></p>
+<p><code>Probability distribution functions with variable parameters represent a family of distributions.</code></p>
 <h4 id="relating-neural-networks-and-probability-distributions">Relating Neural networks and probability distributions</h4>
 <p>Now that we have our basic concepts cleared, it will be easy to define a relationship between the two. However, our initial statement that neural networks represent probability distributions needs a slight modification. Technically, neural networks parameterize probability distributions. The output of a neural network is used as the parameters in a given probability distribution. The family of distributions that the neural network parameterizes mainly depends on the architecture of the neural network and the loss function used to train it.</p>
 <p>For example, if we were to consider the task of classifying whether a car is present in a given image, let us assume that the neural network outputs a single scalar value whose range is from 0 to 1 (1-&gt; Car is present in the image, 0-&gt; Car is not present in the image). Since the two events are mutually exhaustive, we can assume the neural network is parameterizing a Bernoulli distribution, that is, it outputs the value p. Given p, we can plug it into the Bernoulli distribution function and determine the mode of the distribution, thus obtaining our answer.</p>
-<p><code> In the event that the output is a real number, the neural network would most likely parameterize a Gaussian distribution. Given that its mean, median, and mode are the same, determining only the mean as a parameter is enough. Similarly, by imposing suitable constraints, we can make the neural network explicitly parameterize the distribution we want. </code></p>
+<p><code>In the event that the output is a real number, the neural network would most likely parameterize a Gaussian distribution. Given that its mean, median, and mode are the same, determining only the mean as a parameter is enough. Similarly, by imposing suitable constraints, we can make the neural network explicitly parameterize the distribution we want.</code></p>
 <p>Thus, this article has explored the relation between neural networks and probability as promised. As a bonus, we also discovered a new perspective on randomness and why incorporating it in deep learning is so important.</p>
 
           </article>

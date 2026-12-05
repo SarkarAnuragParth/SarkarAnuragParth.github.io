@@ -9,25 +9,25 @@
     <lastBuildDate>Fri, 10 Jul 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>How Neural networks are tied to probability distributions</title>
+      <link>http://localhost:1313/posts/probability-in-nn/</link>
+      <pubDate>Sun, 12 Jan 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/probability-in-nn/</guid>
+      <description>Clarifying the relation between neural networks and probability distributions</description>
+    </item>
+    <item>
       <title>Implementing DragGAN using JAX &amp; Flax NNX</title>
       <link>http://localhost:1313/projects/implementing-draggan-using-jax--flax-nnx/</link>
       <pubDate>Fri, 10 Jul 2026 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/projects/implementing-draggan-using-jax--flax-nnx/</guid>
-      <description>From-scratch implementation of Drag your GAN — Interactive Point-based Manipulation on the Generative Image Manifold — built in JAX and Flax NNX</description>
+      <description>&lt;p&gt;&lt;em&gt;I have never used the JAX framework before but wanted to learn it. So I decided to read the &lt;a href=&#34;https://arxiv.org/pdf/2305.10973&#34;&gt;DragGAN paper&lt;/a&gt; and implement it using JAX and Flax NNX. This post will cover a high-level overview of DragGAN, things I found interesting about the JAX framework, analysis of my implementation, experiments and corresponding findings. I will not cover implementation details here, you can go through the repository, and my &lt;strong&gt;&lt;a href=&#34;http://localhost:1313/posts/implementation-experience-and-thought-process---draggan-flax/&#34;&gt;thought dump&lt;/a&gt;&lt;/strong&gt; for that&lt;/em&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Implementation Experience and Thought Process - DragGAN</title>
       <link>http://localhost:1313/posts/implementation-experience-and-thought-process---draggan-flax/</link>
       <pubDate>Wed, 08 Jul 2026 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/posts/implementation-experience-and-thought-process---draggan-flax/</guid>
-      <description>Clarifying the relation between neural networks and probability distributions</description>
-    </item>
-    <item>
-      <title>How Neural networks are tied to probability distributions</title>
-      <link>http://localhost:1313/posts/probability-in-nn/</link>
-      <pubDate>Sun, 12 Jan 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/probability-in-nn/</guid>
-      <description>Clarifying the relation between neural networks and probability distributions</description>
+      <description>A comprehensive dump of my experience implementing DragGAN, and working with JAX for the first time&amp;quot;</description>
     </item>
     <item>
       <title>Understanding Neural Networks</title>
